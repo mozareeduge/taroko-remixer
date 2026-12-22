@@ -6,7 +6,7 @@ Nick Montfort's *Taroko Gorge* (2009) is a short JavaScript program that writes 
 
 **How to cite:** Zare, Mohammad (Mozare). *TAROKO REMIXER*. Version 1.0.4, 2026. https://taroko-remixer.theblackbirdfield.com/ (source: https://github.com/mozareeduge/taroko-remixer)
 
-**Rights and reuse:** see [RIGHTS.md](RIGHTS.md). The citation record does not grant a license to the code or to works in the *Taroko Gorge* lineage.
+**Rights and reuse:** the code is under the [MIT License](LICENSE). The bundled *Taroko Gorge* remixes belong to their authors, and the documentation is reserved. See [RIGHTS.md](RIGHTS.md).
 
 ---
 
